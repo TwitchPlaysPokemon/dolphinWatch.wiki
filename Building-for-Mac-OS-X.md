@@ -1,5 +1,3 @@
-# Mac OSX Build
-
 ## Minimum OS X and Xcode versions
 ---
 
