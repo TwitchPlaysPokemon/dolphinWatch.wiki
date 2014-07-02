@@ -20,7 +20,7 @@ All of the FifoPlayer functionality requires a FIFO log to be recorded. This bas
 - Press *Record* and wait until the recording has finished.
 - Press *Save* and make sure the specified filename uses a `.dff` extension.
 - **Things to keep in mind:** Depending on the game, the settings *Virtual XFB*, *Real XFB* and *EFB copies to RAM* may cause various issues for playback. YMMV, but if the game doesn't require these settings, keep them disabled while recording.
-- Scenes involving texture preloading can only be recorded properly since revision 3.5-173 (198d60c5).
+- Scenes involving texture preloading can only be recorded properly since revision 3.5-173 ([198d60c5](https://github.com/dolphin-emu/dolphin/commit/198d60c5)).
 - When sharing FIFO logs with others, you should always post a screenshot of the recorded scene since FIFO logs aren't guaranteed to play back equally on all systems.
 
 
