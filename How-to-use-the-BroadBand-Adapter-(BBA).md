@@ -1,8 +1,4 @@
-## Setup a TAP device
----
-
 This section will explain how to install and configure the software necessary for BBA use.
-
 
 ### Windows
 ---
@@ -33,7 +29,7 @@ You'll also need to change your network settings to configure IP/gateway on br0 
 Linux doesn't support adding a wireless interface to a bridge as of July 2012 so you need a wired NIC for that to work.
 
 
-## Configure Dolphin
+### Configure Dolphin
 ---
 
 Config -> Gamecube -> SP1, select BBA.
