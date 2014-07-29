@@ -1,6 +1,4 @@
-A Compendium of GameCube Action Replay Code Types
-
-Note: This is not a Complete code type list.
+Note: This is not a complete code type list.
 
 The purpose of this document is to catalogue and explain the effects of different AR code types in a clear, concise, and easy to read format. Please note that this document is not intended to explain EVERY code type, only those of interest to the amateur hacker.
 
