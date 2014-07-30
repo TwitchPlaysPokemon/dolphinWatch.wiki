@@ -1,5 +1,12 @@
 By kenobi & Parasyte
 
+## Table of Contents
+---
+- [Special Notes](#special-notes)
+- [Type Z Codes](#type-z-codes)
+- [Normal Codes](#normal-codes)
+- [Conditional Codes](#conditional-codes-type-1-to-7)
+
 
 ## Special Notes
 ---
