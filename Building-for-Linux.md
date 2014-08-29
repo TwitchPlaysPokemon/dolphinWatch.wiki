@@ -8,6 +8,7 @@ Dolphin runs on 64-bit Linux distributions. These instructions explain how to bu
 ---
 
 **Downloading build dependencies**
+
 See the [build dependencies](#build-dependencies) below for a list of packages you will need to install.
 On Debian-based distributions, you can use `apt-get` to install them. 
 
