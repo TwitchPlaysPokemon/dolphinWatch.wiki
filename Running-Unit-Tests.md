@@ -2,9 +2,10 @@ The Dolphin source code contains unit tests that aim to:
 * Help find bugs when porting Dolphin to a new platform
 * Make refactoring and code changes safer by enforcing API contracts
 
-The tests are located in the ``Source/UnitTests`` directory and use the [Google Test](https://code.google.com/p/googletest/) framework.
+The tests are located in the `Source/UnitTests` directory and use the [Google Test](https://code.google.com/p/googletest/) framework.
 
 ## Running tests on Windows
+---
 
 The UnitTests project is compiled as part of the normal build on Windows.  
 There are a few ways to run the tests:
@@ -25,9 +26,10 @@ Requires a version of Visual Studio supporting extensions.
   ```
 
 ## Running tests on CMake-based systems (Linux / OS X)
+---
 
-Use the ``unittests`` build target:
+Use the `unittests` build target:
 
     make unittests
 
-Each module test can also be run independently using the binaries in ``$OUTPUT_DIR/Binaries/Tests``.
+Each module test can also be run independently using the binaries in `$OUTPUT_DIR/Binaries/Tests`.
