@@ -113,3 +113,4 @@ Most of the time, any problems in the build process are due to user error. It's 
 - libsoil-dev (optional, if not found will be built statically)
 - libsfml-dev (optional, if not found will be built statically) 
 - SDL 2.0 (build from source to avoid a bug with rumble-enabled controllers)
+ - [The bug](https://bugzilla.libsdl.org/show_bug.cgi?id=2648) in question is present in SDL 2.0.2 and SDL 2.0.3. The bug has been fixed in the development version of SDL, which can be downloaded [from here.](http://libsdl.org/hg.php)
