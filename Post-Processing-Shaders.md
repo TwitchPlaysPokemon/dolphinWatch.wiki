@@ -167,7 +167,7 @@ This only works for the Option type configuration option
 Takes the OptionName that was defined in the configuration
 - Example
 ```c++
-if (OptionEnable(BEVEL)) { /* Do Stuff*/ }
+if (OptionEnabled(BEVEL)) { /* Do Stuff*/ }
 ```
 ***
 ```c++
