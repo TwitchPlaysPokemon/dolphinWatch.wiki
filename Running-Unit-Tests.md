@@ -4,6 +4,8 @@ The Dolphin source code contains unit tests that aim to:
 
 The tests are located in the `Source/UnitTests` directory and use the [Google Test](https://code.google.com/p/googletest/) framework.
 
+For tests that can compare Dolphin to actual hardware, see the [hwtests repository](https://github.com/dolphin-emu/hwtests).
+
 ## Running tests on Windows
 ---
 
