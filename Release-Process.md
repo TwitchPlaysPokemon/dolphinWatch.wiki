@@ -25,4 +25,4 @@ Releases are supposed to be tagged on the "stable" branch. Whenever a major rele
 15. Forward announcement to social media (Facebook, …).
 16. Update the forum header to say that a new release has happened (Admin CP, Templates&Style, Templates, Simpl Templates, Header Templates, header, Options, Full Edit, then update the html with the new version and links)
 17. Update the wiki templates, [Sitenotice](https://wiki.dolphin-emu.org/index.php?title=MediaWiki:Sitenotice) and [Anonnotice](https://wiki.dolphin-emu.org/index.php?title=MediaWiki:Anonnotice), with the appropriate version and links.
-18. **Major** releases only: Merge stable back to master to bump the version number.
+18. Merge stable back to master to bump the version number.
