@@ -102,6 +102,7 @@ Most of the time, any problems in the build process are due to user error. It's 
 - libxrandr-dev (optional, for switching desktop resolution in fullscreen mode)
 - libxext-dev
 - libreadline-dev
+- libevdev-dev
 - libasound-dev (optional, for ALSA sound backend)
 - libpulse-dev (optional, for PulseAudio sound backend)
 - libao-dev (optional, for AO sound backend)
