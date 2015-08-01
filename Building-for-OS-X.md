@@ -17,15 +17,15 @@ cd ~/dolphin-emu
 
 To build with CMake (optionally verbose): Download and install [CMake](http://www.cmake.org/cmake/resources/software.html) if you don't have it.
 
-#### CMake Notes
-
-To build Dolphin from scratch using CMake,
+Then:
 ```bash
 mkdir -p build
 cd build
 cmake ..
 make
 ```
+
+#### CMake Notes
 
 The `-j` option can be passed to `make` in order to compile multiple objects at once.
 A good rule of thumb is number of CPU cores plus one. For example, on a quad core CPU `make -j5` would be a good choice.
