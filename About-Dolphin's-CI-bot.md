@@ -5,7 +5,7 @@
 * Automatically builds incoming pull requests authored by trusted developers, and rebuilds on PR updates.
 * Updates PR status based on the CI builds/tests results.
 * Show updates about GitHub activity on Dolphin's IRC channel.
-* Shows updates about outstanding [Issues](https://code.google.com/p/dolphin-emu/issues) on Dolphin's IRC channel.
+* Shows updates about outstanding [Issues](https://bugs.dolphin-emu.org/projects/emulator) on Dolphin's IRC channel.
 * Provides a way for Dolphin maintainers to allow a PR author to merge their PR by themselves.
 
 ## Reverse PR approval workflow
