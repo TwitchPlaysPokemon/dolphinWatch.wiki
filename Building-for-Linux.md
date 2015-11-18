@@ -19,7 +19,7 @@ It's strongly recommended to perform a global installation via `sudo make instal
 
 ## Externally Managed Packages
 
-On some distributions of Linux, package maintainers provide builds of Dolphin. These are listed below:
+On some distributions of Linux, package maintainers provide unmodified builds of Dolphin. These are listed below:
 
 - [Arch Linux](https://aur.archlinux.org/packages/dolphin-emu-git/)
 
